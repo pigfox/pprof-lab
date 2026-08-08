@@ -1,0 +1,5 @@
+# Build outputs. The capture binary is reproducible from source and the pinned
+# toolchain; the artifacts it produces ARE tracked, because they are the point.
+bin/
+bin-capture
+cover.out
